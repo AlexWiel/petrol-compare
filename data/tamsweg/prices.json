@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:37:59.373Z",
+  "updatedAt": "2026-12-09T15:00:20.708Z",
   "source": "E-Control Spritpreisrechner",
   "location": {
     "name": "Tamsweg",
@@ -18,7 +18,7 @@
         "longitude": 13.9628069,
         "distance": 12.545945176557474,
         "open": true,
-        "price": 1.886,
+        "price": 1.923,
         "openingHours": [
           {
             "label": "Montag",
@@ -82,7 +82,7 @@
         "longitude": 13.80501,
         "distance": 0.6520692699002294,
         "open": true,
-        "price": 2.019,
+        "price": 2.009,
         "openingHours": [
           {
             "label": "Montag",
@@ -137,6 +137,70 @@
         "website": "http://www.avia-moser.at"
       },
       {
+        "id": 1477484,
+        "name": "Rumpold",
+        "address": "Gewerbepark",
+        "postalCode": "5580",
+        "city": "Tamsweg",
+        "latitude": 47.133005,
+        "longitude": 13.795488,
+        "distance": 1.258595822459027,
+        "open": true,
+        "price": 2.009,
+        "openingHours": [
+          {
+            "label": "Montag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 1
+          },
+          {
+            "label": "Dienstag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 2
+          },
+          {
+            "label": "Mittwoch",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 3
+          },
+          {
+            "label": "Donnerstag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 4
+          },
+          {
+            "label": "Freitag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 5
+          },
+          {
+            "label": "Samstag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 6
+          },
+          {
+            "label": "Sonntag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 7
+          },
+          {
+            "label": "Feiertag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 8
+          }
+        ],
+        "telephone": "+43384738005016",
+        "website": "http://rumpold.net"
+      },
+      {
         "id": 1474151,
         "name": "eni24",
         "address": "Katschberg Bundesstrasse",
@@ -146,7 +210,7 @@
         "longitude": 13.684,
         "distance": 9.58907674876661,
         "open": true,
-        "price": 2.019,
+        "price": 2.009,
         "openingHours": [
           {
             "label": "Montag",
@@ -198,6 +262,70 @@
           }
         ],
         "telephone": "06478800",
+        "website": null
+      },
+      {
+        "id": 449140,
+        "name": "Shell Austria",
+        "address": "ZINSGASSE 20",
+        "postalCode": "5580",
+        "city": "TAMSWEG",
+        "latitude": 47.13165,
+        "longitude": 13.8077,
+        "distance": 0.43273301179696894,
+        "open": true,
+        "price": 2.029,
+        "openingHours": [
+          {
+            "label": "Montag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 1
+          },
+          {
+            "label": "Dienstag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 2
+          },
+          {
+            "label": "Mittwoch",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 3
+          },
+          {
+            "label": "Donnerstag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 4
+          },
+          {
+            "label": "Freitag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 5
+          },
+          {
+            "label": "Samstag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 6
+          },
+          {
+            "label": "Sonntag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 7
+          },
+          {
+            "label": "Feiertag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 8
+          }
+        ],
+        "telephone": "064742286",
         "website": null
       },
       {
@@ -263,134 +391,6 @@
         ],
         "telephone": "4364746152",
         "website": "http://www.salzburger-lagerhaus.at"
-      },
-      {
-        "id": 449140,
-        "name": "Shell Austria",
-        "address": "ZINSGASSE 20",
-        "postalCode": "5580",
-        "city": "TAMSWEG",
-        "latitude": 47.13165,
-        "longitude": 13.8077,
-        "distance": 0.43273301179696894,
-        "open": true,
-        "price": 2.039,
-        "openingHours": [
-          {
-            "label": "Montag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 1
-          },
-          {
-            "label": "Dienstag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 2
-          },
-          {
-            "label": "Mittwoch",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 3
-          },
-          {
-            "label": "Donnerstag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 4
-          },
-          {
-            "label": "Freitag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 5
-          },
-          {
-            "label": "Samstag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 6
-          },
-          {
-            "label": "Sonntag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 7
-          },
-          {
-            "label": "Feiertag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 8
-          }
-        ],
-        "telephone": "064742286",
-        "website": null
-      },
-      {
-        "id": 1477484,
-        "name": "Rumpold",
-        "address": "Gewerbepark",
-        "postalCode": "5580",
-        "city": "Tamsweg",
-        "latitude": 47.133005,
-        "longitude": 13.795488,
-        "distance": 1.258595822459027,
-        "open": true,
-        "price": null,
-        "openingHours": [
-          {
-            "label": "Montag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 1
-          },
-          {
-            "label": "Dienstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 2
-          },
-          {
-            "label": "Mittwoch",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 3
-          },
-          {
-            "label": "Donnerstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 4
-          },
-          {
-            "label": "Freitag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 5
-          },
-          {
-            "label": "Samstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 6
-          },
-          {
-            "label": "Sonntag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 7
-          },
-          {
-            "label": "Feiertag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 8
-          }
-        ],
-        "telephone": "+43384738005016",
-        "website": "http://rumpold.net"
       },
       {
         "id": 280,
@@ -660,7 +660,7 @@
         "longitude": 13.9628069,
         "distance": 12.545945176557474,
         "open": true,
-        "price": 1.612,
+        "price": 1.658,
         "openingHours": [
           {
             "label": "Montag",
