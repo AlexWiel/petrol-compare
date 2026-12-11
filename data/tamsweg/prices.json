@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:00:20.708Z",
+  "updatedAt": "2026-12-11T12:06:29.153Z",
   "source": "E-Control Spritpreisrechner",
   "location": {
     "name": "Tamsweg",
@@ -18,7 +18,7 @@
         "longitude": 13.9628069,
         "distance": 12.545945176557474,
         "open": true,
-        "price": 1.923,
+        "price": 1.919,
         "openingHours": [
           {
             "label": "Montag",
@@ -82,7 +82,7 @@
         "longitude": 13.80501,
         "distance": 0.6520692699002294,
         "open": true,
-        "price": 2.009,
+        "price": 1.989,
         "openingHours": [
           {
             "label": "Montag",
@@ -146,7 +146,7 @@
         "longitude": 13.795488,
         "distance": 1.258595822459027,
         "open": true,
-        "price": 2.009,
+        "price": 1.989,
         "openingHours": [
           {
             "label": "Montag",
@@ -199,70 +199,6 @@
         ],
         "telephone": "+43384738005016",
         "website": "http://rumpold.net"
-      },
-      {
-        "id": 1474151,
-        "name": "eni24",
-        "address": "Katschberg Bundesstrasse",
-        "postalCode": "5570",
-        "city": "Mauterndorf",
-        "latitude": 47.1295,
-        "longitude": 13.684,
-        "distance": 9.58907674876661,
-        "open": true,
-        "price": 2.009,
-        "openingHours": [
-          {
-            "label": "Montag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 1
-          },
-          {
-            "label": "Dienstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 2
-          },
-          {
-            "label": "Mittwoch",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 3
-          },
-          {
-            "label": "Donnerstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 4
-          },
-          {
-            "label": "Freitag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 5
-          },
-          {
-            "label": "Samstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 6
-          },
-          {
-            "label": "Sonntag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 7
-          },
-          {
-            "label": "Feiertag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 8
-          }
-        ],
-        "telephone": "06478800",
-        "website": null
       },
       {
         "id": 449140,
@@ -391,6 +327,70 @@
         ],
         "telephone": "4364746152",
         "website": "http://www.salzburger-lagerhaus.at"
+      },
+      {
+        "id": 1474151,
+        "name": "eni24",
+        "address": "Katschberg Bundesstrasse",
+        "postalCode": "5570",
+        "city": "Mauterndorf",
+        "latitude": 47.1295,
+        "longitude": 13.684,
+        "distance": 9.58907674876661,
+        "open": true,
+        "price": 2.029,
+        "openingHours": [
+          {
+            "label": "Montag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 1
+          },
+          {
+            "label": "Dienstag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 2
+          },
+          {
+            "label": "Mittwoch",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 3
+          },
+          {
+            "label": "Donnerstag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 4
+          },
+          {
+            "label": "Freitag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 5
+          },
+          {
+            "label": "Samstag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 6
+          },
+          {
+            "label": "Sonntag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 7
+          },
+          {
+            "label": "Feiertag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 8
+          }
+        ],
+        "telephone": "06478800",
+        "website": null
       },
       {
         "id": 280,
@@ -660,7 +660,7 @@
         "longitude": 13.9628069,
         "distance": 12.545945176557474,
         "open": true,
-        "price": 1.658,
+        "price": 1.674,
         "openingHours": [
           {
             "label": "Montag",
@@ -713,70 +713,6 @@
         ],
         "telephone": "4335342318",
         "website": "https://www.socarenergy.at/"
-      },
-      {
-        "id": 628750,
-        "name": "AVIA Xpress (Automaten-Tankstelle)",
-        "address": "Zinsgasse 21",
-        "postalCode": "5580",
-        "city": "Tamsweg",
-        "latitude": 47.132756,
-        "longitude": 13.80501,
-        "distance": 0.6520692699002294,
-        "open": true,
-        "price": 1.699,
-        "openingHours": [
-          {
-            "label": "Montag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 1
-          },
-          {
-            "label": "Dienstag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 2
-          },
-          {
-            "label": "Mittwoch",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 3
-          },
-          {
-            "label": "Donnerstag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 4
-          },
-          {
-            "label": "Freitag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 5
-          },
-          {
-            "label": "Samstag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 6
-          },
-          {
-            "label": "Sonntag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 7
-          },
-          {
-            "label": "Feiertag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 8
-          }
-        ],
-        "telephone": "43775287991",
-        "website": "http://www.avia-moser.at"
       },
       {
         "id": 27330,
@@ -843,70 +779,6 @@
         "website": "http://www.salzburger-lagerhaus.at"
       },
       {
-        "id": 1474151,
-        "name": "eni24",
-        "address": "Katschberg Bundesstrasse",
-        "postalCode": "5570",
-        "city": "Mauterndorf",
-        "latitude": 47.1295,
-        "longitude": 13.684,
-        "distance": 9.58907674876661,
-        "open": true,
-        "price": 1.699,
-        "openingHours": [
-          {
-            "label": "Montag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 1
-          },
-          {
-            "label": "Dienstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 2
-          },
-          {
-            "label": "Mittwoch",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 3
-          },
-          {
-            "label": "Donnerstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 4
-          },
-          {
-            "label": "Freitag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 5
-          },
-          {
-            "label": "Samstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 6
-          },
-          {
-            "label": "Sonntag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 7
-          },
-          {
-            "label": "Feiertag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 8
-          }
-        ],
-        "telephone": "06478800",
-        "website": null
-      },
-      {
         "id": 449140,
         "name": "Shell Austria",
         "address": "ZINSGASSE 20",
@@ -916,7 +788,7 @@
         "longitude": 13.8077,
         "distance": 0.43273301179696894,
         "open": true,
-        "price": 1.719,
+        "price": 1.729,
         "openingHours": [
           {
             "label": "Montag",
@@ -971,67 +843,131 @@
         "website": null
       },
       {
-        "id": 1484247,
-        "name": "Autohaus Griessner GmbH",
-        "address": "Markt 117",
-        "postalCode": "5570",
-        "city": "Mauterndorf",
-        "latitude": 47.13381007899696,
-        "longitude": 13.684237484614444,
-        "distance": 9.589403325933311,
+        "id": 628750,
+        "name": "AVIA Xpress (Automaten-Tankstelle)",
+        "address": "Zinsgasse 21",
+        "postalCode": "5580",
+        "city": "Tamsweg",
+        "latitude": 47.132756,
+        "longitude": 13.80501,
+        "distance": 0.6520692699002294,
         "open": true,
-        "price": null,
+        "price": 1.729,
         "openingHours": [
           {
             "label": "Montag",
-            "from": "07:30",
-            "to": "17:30",
+            "from": "06:00",
+            "to": "22:00",
             "order": 1
           },
           {
             "label": "Dienstag",
-            "from": "07:30",
-            "to": "17:30",
+            "from": "06:00",
+            "to": "22:00",
             "order": 2
           },
           {
             "label": "Mittwoch",
-            "from": "07:30",
-            "to": "17:30",
+            "from": "06:00",
+            "to": "22:00",
             "order": 3
           },
           {
             "label": "Donnerstag",
-            "from": "07:30",
-            "to": "17:30",
+            "from": "06:00",
+            "to": "22:00",
             "order": 4
           },
           {
             "label": "Freitag",
-            "from": "07:30",
-            "to": "17:30",
+            "from": "06:00",
+            "to": "22:00",
             "order": 5
           },
           {
             "label": "Samstag",
-            "from": "08:00",
-            "to": "12:00",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 6
+          },
+          {
+            "label": "Sonntag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 7
+          },
+          {
+            "label": "Feiertag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 8
+          }
+        ],
+        "telephone": "43775287991",
+        "website": "http://www.avia-moser.at"
+      },
+      {
+        "id": 1474151,
+        "name": "eni24",
+        "address": "Katschberg Bundesstrasse",
+        "postalCode": "5570",
+        "city": "Mauterndorf",
+        "latitude": 47.1295,
+        "longitude": 13.684,
+        "distance": 9.58907674876661,
+        "open": true,
+        "price": 1.729,
+        "openingHours": [
+          {
+            "label": "Montag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 1
+          },
+          {
+            "label": "Dienstag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 2
+          },
+          {
+            "label": "Mittwoch",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 3
+          },
+          {
+            "label": "Donnerstag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 4
+          },
+          {
+            "label": "Freitag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 5
+          },
+          {
+            "label": "Samstag",
+            "from": "00:00",
+            "to": "24:00",
             "order": 6
           },
           {
             "label": "Sonntag",
             "from": "00:00",
-            "to": "00:00",
+            "to": "24:00",
             "order": 7
           },
           {
             "label": "Feiertag",
             "from": "00:00",
-            "to": "00:00",
+            "to": "24:00",
             "order": 8
           }
         ],
-        "telephone": null,
+        "telephone": "06478800",
         "website": null
       },
       {
@@ -1220,6 +1156,70 @@
             "label": "Feiertag",
             "from": "08:00",
             "to": "22:30",
+            "order": 8
+          }
+        ],
+        "telephone": null,
+        "website": null
+      },
+      {
+        "id": 1484247,
+        "name": "Autohaus Griessner GmbH",
+        "address": "Markt 117",
+        "postalCode": "5570",
+        "city": "Mauterndorf",
+        "latitude": 47.13381007899696,
+        "longitude": 13.684237484614444,
+        "distance": 9.589403325933311,
+        "open": true,
+        "price": null,
+        "openingHours": [
+          {
+            "label": "Montag",
+            "from": "07:30",
+            "to": "17:30",
+            "order": 1
+          },
+          {
+            "label": "Dienstag",
+            "from": "07:30",
+            "to": "17:30",
+            "order": 2
+          },
+          {
+            "label": "Mittwoch",
+            "from": "07:30",
+            "to": "17:30",
+            "order": 3
+          },
+          {
+            "label": "Donnerstag",
+            "from": "07:30",
+            "to": "17:30",
+            "order": 4
+          },
+          {
+            "label": "Freitag",
+            "from": "07:30",
+            "to": "17:30",
+            "order": 5
+          },
+          {
+            "label": "Samstag",
+            "from": "08:00",
+            "to": "12:00",
+            "order": 6
+          },
+          {
+            "label": "Sonntag",
+            "from": "00:00",
+            "to": "00:00",
+            "order": 7
+          },
+          {
+            "label": "Feiertag",
+            "from": "00:00",
+            "to": "00:00",
             "order": 8
           }
         ],
