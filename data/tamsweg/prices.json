@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T12:06:29.153Z",
+  "updatedAt": "2026-12-13T10:02:10.749Z",
   "source": "E-Control Spritpreisrechner",
   "location": {
     "name": "Tamsweg",
@@ -18,7 +18,7 @@
         "longitude": 13.9628069,
         "distance": 12.545945176557474,
         "open": true,
-        "price": 1.919,
+        "price": 1.853,
         "openingHours": [
           {
             "label": "Montag",
@@ -201,6 +201,70 @@
         "website": "http://rumpold.net"
       },
       {
+        "id": 1474151,
+        "name": "eni24",
+        "address": "Katschberg Bundesstrasse",
+        "postalCode": "5570",
+        "city": "Mauterndorf",
+        "latitude": 47.1295,
+        "longitude": 13.684,
+        "distance": 9.58907674876661,
+        "open": true,
+        "price": 1.989,
+        "openingHours": [
+          {
+            "label": "Montag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 1
+          },
+          {
+            "label": "Dienstag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 2
+          },
+          {
+            "label": "Mittwoch",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 3
+          },
+          {
+            "label": "Donnerstag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 4
+          },
+          {
+            "label": "Freitag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 5
+          },
+          {
+            "label": "Samstag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 6
+          },
+          {
+            "label": "Sonntag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 7
+          },
+          {
+            "label": "Feiertag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 8
+          }
+        ],
+        "telephone": "06478800",
+        "website": null
+      },
+      {
         "id": 449140,
         "name": "Shell Austria",
         "address": "ZINSGASSE 20",
@@ -210,7 +274,7 @@
         "longitude": 13.8077,
         "distance": 0.43273301179696894,
         "open": true,
-        "price": 2.029,
+        "price": 2.009,
         "openingHours": [
           {
             "label": "Montag",
@@ -274,7 +338,7 @@
         "longitude": 13.8082987,
         "distance": 0.7242637082073807,
         "open": true,
-        "price": 2.029,
+        "price": null,
         "openingHours": [
           {
             "label": "Montag",
@@ -327,70 +391,6 @@
         ],
         "telephone": "4364746152",
         "website": "http://www.salzburger-lagerhaus.at"
-      },
-      {
-        "id": 1474151,
-        "name": "eni24",
-        "address": "Katschberg Bundesstrasse",
-        "postalCode": "5570",
-        "city": "Mauterndorf",
-        "latitude": 47.1295,
-        "longitude": 13.684,
-        "distance": 9.58907674876661,
-        "open": true,
-        "price": 2.029,
-        "openingHours": [
-          {
-            "label": "Montag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 1
-          },
-          {
-            "label": "Dienstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 2
-          },
-          {
-            "label": "Mittwoch",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 3
-          },
-          {
-            "label": "Donnerstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 4
-          },
-          {
-            "label": "Freitag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 5
-          },
-          {
-            "label": "Samstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 6
-          },
-          {
-            "label": "Sonntag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 7
-          },
-          {
-            "label": "Feiertag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 8
-          }
-        ],
-        "telephone": "06478800",
-        "website": null
       },
       {
         "id": 280,
@@ -529,7 +529,7 @@
         "latitude": 47.13381007899696,
         "longitude": 13.684237484614444,
         "distance": 9.589403325933311,
-        "open": true,
+        "open": false,
         "price": null,
         "openingHours": [
           {
@@ -660,7 +660,7 @@
         "longitude": 13.9628069,
         "distance": 12.545945176557474,
         "open": true,
-        "price": 1.674,
+        "price": 1.607,
         "openingHours": [
           {
             "label": "Montag",
@@ -713,6 +713,70 @@
         ],
         "telephone": "4335342318",
         "website": "https://www.socarenergy.at/"
+      },
+      {
+        "id": 628750,
+        "name": "AVIA Xpress (Automaten-Tankstelle)",
+        "address": "Zinsgasse 21",
+        "postalCode": "5580",
+        "city": "Tamsweg",
+        "latitude": 47.132756,
+        "longitude": 13.80501,
+        "distance": 0.6520692699002294,
+        "open": true,
+        "price": 1.699,
+        "openingHours": [
+          {
+            "label": "Montag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 1
+          },
+          {
+            "label": "Dienstag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 2
+          },
+          {
+            "label": "Mittwoch",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 3
+          },
+          {
+            "label": "Donnerstag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 4
+          },
+          {
+            "label": "Freitag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 5
+          },
+          {
+            "label": "Samstag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 6
+          },
+          {
+            "label": "Sonntag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 7
+          },
+          {
+            "label": "Feiertag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 8
+          }
+        ],
+        "telephone": "43775287991",
+        "website": "http://www.avia-moser.at"
       },
       {
         "id": 27330,
@@ -779,134 +843,6 @@
         "website": "http://www.salzburger-lagerhaus.at"
       },
       {
-        "id": 449140,
-        "name": "Shell Austria",
-        "address": "ZINSGASSE 20",
-        "postalCode": "5580",
-        "city": "TAMSWEG",
-        "latitude": 47.13165,
-        "longitude": 13.8077,
-        "distance": 0.43273301179696894,
-        "open": true,
-        "price": 1.729,
-        "openingHours": [
-          {
-            "label": "Montag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 1
-          },
-          {
-            "label": "Dienstag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 2
-          },
-          {
-            "label": "Mittwoch",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 3
-          },
-          {
-            "label": "Donnerstag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 4
-          },
-          {
-            "label": "Freitag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 5
-          },
-          {
-            "label": "Samstag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 6
-          },
-          {
-            "label": "Sonntag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 7
-          },
-          {
-            "label": "Feiertag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 8
-          }
-        ],
-        "telephone": "064742286",
-        "website": null
-      },
-      {
-        "id": 628750,
-        "name": "AVIA Xpress (Automaten-Tankstelle)",
-        "address": "Zinsgasse 21",
-        "postalCode": "5580",
-        "city": "Tamsweg",
-        "latitude": 47.132756,
-        "longitude": 13.80501,
-        "distance": 0.6520692699002294,
-        "open": true,
-        "price": 1.729,
-        "openingHours": [
-          {
-            "label": "Montag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 1
-          },
-          {
-            "label": "Dienstag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 2
-          },
-          {
-            "label": "Mittwoch",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 3
-          },
-          {
-            "label": "Donnerstag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 4
-          },
-          {
-            "label": "Freitag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 5
-          },
-          {
-            "label": "Samstag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 6
-          },
-          {
-            "label": "Sonntag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 7
-          },
-          {
-            "label": "Feiertag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 8
-          }
-        ],
-        "telephone": "43775287991",
-        "website": "http://www.avia-moser.at"
-      },
-      {
         "id": 1474151,
         "name": "eni24",
         "address": "Katschberg Bundesstrasse",
@@ -916,7 +852,7 @@
         "longitude": 13.684,
         "distance": 9.58907674876661,
         "open": true,
-        "price": 1.729,
+        "price": 1.699,
         "openingHours": [
           {
             "label": "Montag",
@@ -968,6 +904,70 @@
           }
         ],
         "telephone": "06478800",
+        "website": null
+      },
+      {
+        "id": 449140,
+        "name": "Shell Austria",
+        "address": "ZINSGASSE 20",
+        "postalCode": "5580",
+        "city": "TAMSWEG",
+        "latitude": 47.13165,
+        "longitude": 13.8077,
+        "distance": 0.43273301179696894,
+        "open": true,
+        "price": 1.719,
+        "openingHours": [
+          {
+            "label": "Montag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 1
+          },
+          {
+            "label": "Dienstag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 2
+          },
+          {
+            "label": "Mittwoch",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 3
+          },
+          {
+            "label": "Donnerstag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 4
+          },
+          {
+            "label": "Freitag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 5
+          },
+          {
+            "label": "Samstag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 6
+          },
+          {
+            "label": "Sonntag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 7
+          },
+          {
+            "label": "Feiertag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 8
+          }
+        ],
+        "telephone": "064742286",
         "website": null
       },
       {
@@ -1171,7 +1171,7 @@
         "latitude": 47.13381007899696,
         "longitude": 13.684237484614444,
         "distance": 9.589403325933311,
-        "open": true,
+        "open": false,
         "price": null,
         "openingHours": [
           {
