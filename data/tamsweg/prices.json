@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T10:02:10.749Z",
+  "updatedAt": "2026-12-14T17:37:37.016Z",
   "source": "E-Control Spritpreisrechner",
   "location": {
     "name": "Tamsweg",
@@ -18,7 +18,7 @@
         "longitude": 13.9628069,
         "distance": 12.545945176557474,
         "open": true,
-        "price": 1.853,
+        "price": 1.873,
         "openingHours": [
           {
             "label": "Montag",
@@ -82,7 +82,7 @@
         "longitude": 13.80501,
         "distance": 0.6520692699002294,
         "open": true,
-        "price": 1.989,
+        "price": 1.969,
         "openingHours": [
           {
             "label": "Montag",
@@ -146,7 +146,7 @@
         "longitude": 13.795488,
         "distance": 1.258595822459027,
         "open": true,
-        "price": 1.989,
+        "price": 1.969,
         "openingHours": [
           {
             "label": "Montag",
@@ -210,7 +210,7 @@
         "longitude": 13.684,
         "distance": 9.58907674876661,
         "open": true,
-        "price": 1.989,
+        "price": 1.969,
         "openingHours": [
           {
             "label": "Montag",
@@ -274,7 +274,7 @@
         "longitude": 13.8077,
         "distance": 0.43273301179696894,
         "open": true,
-        "price": 2.009,
+        "price": 1.989,
         "openingHours": [
           {
             "label": "Montag",
@@ -338,7 +338,7 @@
         "longitude": 13.8082987,
         "distance": 0.7242637082073807,
         "open": true,
-        "price": null,
+        "price": 1.989,
         "openingHours": [
           {
             "label": "Montag",
@@ -660,7 +660,7 @@
         "longitude": 13.9628069,
         "distance": 12.545945176557474,
         "open": true,
-        "price": 1.607,
+        "price": 1.656,
         "openingHours": [
           {
             "label": "Montag",
