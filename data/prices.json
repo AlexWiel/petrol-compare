@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T13:20:51.146Z",
+  "updatedAt": "2026-12-19T18:31:57.998Z",
   "source": "E-Control Spritpreisrechner",
   "location": {
     "name": "Klagenfurt Nord",
@@ -18,7 +18,7 @@
         "longitude": 14.28436,
         "distance": 1.2598584797545662,
         "open": true,
-        "price": 1.843,
+        "price": 1.834,
         "openingHours": [
           {
             "label": "Montag",
@@ -73,134 +73,6 @@
         "website": "http://www.diskonttanken.at/"
       },
       {
-        "id": 267,
-        "name": "AVANTI - Klagenfurt Feldkirchnerstraße 275",
-        "address": "Feldkirchnerstrasse 275",
-        "postalCode": "9020",
-        "city": "Klagenfurt",
-        "latitude": 46.65383,
-        "longitude": 14.28047,
-        "distance": 1.794486957631403,
-        "open": true,
-        "price": 1.843,
-        "openingHours": [
-          {
-            "label": "Montag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 1
-          },
-          {
-            "label": "Dienstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 2
-          },
-          {
-            "label": "Mittwoch",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 3
-          },
-          {
-            "label": "Donnerstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 4
-          },
-          {
-            "label": "Freitag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 5
-          },
-          {
-            "label": "Samstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 6
-          },
-          {
-            "label": "Sonntag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 7
-          },
-          {
-            "label": "Feiertag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 8
-          }
-        ],
-        "telephone": "800202055",
-        "website": "www.omv.com"
-      },
-      {
-        "id": 1354852,
-        "name": "JET TANKSTELLE",
-        "address": "FELDKIRCHNERSTRASSE 130",
-        "postalCode": "9020",
-        "city": "KLAGENFURT",
-        "latitude": 46.640516,
-        "longitude": 14.291635,
-        "distance": 0.6209473967067908,
-        "open": true,
-        "price": 1.844,
-        "openingHours": [
-          {
-            "label": "Montag",
-            "from": "05:00",
-            "to": "23:00",
-            "order": 1
-          },
-          {
-            "label": "Dienstag",
-            "from": "05:00",
-            "to": "23:00",
-            "order": 2
-          },
-          {
-            "label": "Mittwoch",
-            "from": "05:00",
-            "to": "23:00",
-            "order": 3
-          },
-          {
-            "label": "Donnerstag",
-            "from": "05:00",
-            "to": "23:00",
-            "order": 4
-          },
-          {
-            "label": "Freitag",
-            "from": "05:00",
-            "to": "23:00",
-            "order": 5
-          },
-          {
-            "label": "Samstag",
-            "from": "05:00",
-            "to": "23:00",
-            "order": 6
-          },
-          {
-            "label": "Sonntag",
-            "from": "06:00",
-            "to": "23:00",
-            "order": 7
-          },
-          {
-            "label": "Feiertag",
-            "from": "06:00",
-            "to": "23:00",
-            "order": 8
-          }
-        ],
-        "telephone": "0463419190",
-        "website": null
-      },
-      {
         "id": 33385,
         "name": "SOCAR Klagenfurt-St.Veiter-Straße",
         "address": "St. Veiter Straße 94",
@@ -210,7 +82,7 @@
         "longitude": 14.3126125,
         "distance": 1.3693731705680952,
         "open": true,
-        "price": 1.85,
+        "price": 1.834,
         "openingHours": [
           {
             "label": "Montag",
@@ -274,7 +146,7 @@
         "longitude": 14.31387,
         "distance": 1.6081931169046637,
         "open": true,
-        "price": 1.85,
+        "price": 1.834,
         "openingHours": [
           {
             "label": "Montag",
@@ -327,6 +199,134 @@
         ],
         "telephone": "800202055",
         "website": "www.omv.com"
+      },
+      {
+        "id": 267,
+        "name": "AVANTI - Klagenfurt Feldkirchnerstraße 275",
+        "address": "Feldkirchnerstrasse 275",
+        "postalCode": "9020",
+        "city": "Klagenfurt",
+        "latitude": 46.65383,
+        "longitude": 14.28047,
+        "distance": 1.794486957631403,
+        "open": true,
+        "price": 1.834,
+        "openingHours": [
+          {
+            "label": "Montag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 1
+          },
+          {
+            "label": "Dienstag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 2
+          },
+          {
+            "label": "Mittwoch",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 3
+          },
+          {
+            "label": "Donnerstag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 4
+          },
+          {
+            "label": "Freitag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 5
+          },
+          {
+            "label": "Samstag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 6
+          },
+          {
+            "label": "Sonntag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 7
+          },
+          {
+            "label": "Feiertag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 8
+          }
+        ],
+        "telephone": "800202055",
+        "website": "www.omv.com"
+      },
+      {
+        "id": 1354852,
+        "name": "JET TANKSTELLE",
+        "address": "FELDKIRCHNERSTRASSE 130",
+        "postalCode": "9020",
+        "city": "KLAGENFURT",
+        "latitude": 46.640516,
+        "longitude": 14.291635,
+        "distance": 0.6209473967067908,
+        "open": true,
+        "price": 1.839,
+        "openingHours": [
+          {
+            "label": "Montag",
+            "from": "05:00",
+            "to": "23:00",
+            "order": 1
+          },
+          {
+            "label": "Dienstag",
+            "from": "05:00",
+            "to": "23:00",
+            "order": 2
+          },
+          {
+            "label": "Mittwoch",
+            "from": "05:00",
+            "to": "23:00",
+            "order": 3
+          },
+          {
+            "label": "Donnerstag",
+            "from": "05:00",
+            "to": "23:00",
+            "order": 4
+          },
+          {
+            "label": "Freitag",
+            "from": "05:00",
+            "to": "23:00",
+            "order": 5
+          },
+          {
+            "label": "Samstag",
+            "from": "05:00",
+            "to": "23:00",
+            "order": 6
+          },
+          {
+            "label": "Sonntag",
+            "from": "06:00",
+            "to": "23:00",
+            "order": 7
+          },
+          {
+            "label": "Feiertag",
+            "from": "06:00",
+            "to": "23:00",
+            "order": 8
+          }
+        ],
+        "telephone": "0463419190",
+        "website": null
       },
       {
         "id": 1474130,
@@ -660,7 +660,7 @@
         "longitude": 14.28436,
         "distance": 1.2598584797545662,
         "open": true,
-        "price": 1.601,
+        "price": 1.589,
         "openingHours": [
           {
             "label": "Montag",
@@ -724,7 +724,7 @@
         "longitude": 14.31387,
         "distance": 1.6081931169046637,
         "open": true,
-        "price": 1.601,
+        "price": 1.589,
         "openingHours": [
           {
             "label": "Montag",
@@ -788,7 +788,7 @@
         "longitude": 14.28047,
         "distance": 1.794486957631403,
         "open": true,
-        "price": 1.601,
+        "price": 1.589,
         "openingHours": [
           {
             "label": "Montag",
@@ -852,7 +852,7 @@
         "longitude": 14.291635,
         "distance": 0.6209473967067908,
         "open": true,
-        "price": 1.606,
+        "price": 1.592,
         "openingHours": [
           {
             "label": "Montag",
@@ -916,7 +916,7 @@
         "longitude": 14.3126125,
         "distance": 1.3693731705680952,
         "open": true,
-        "price": 1.617,
+        "price": 1.602,
         "openingHours": [
           {
             "label": "Montag",
