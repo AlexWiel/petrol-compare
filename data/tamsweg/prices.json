@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T16:20:54.134Z",
+  "updatedAt": "2026-12-19T13:20:51.376Z",
   "source": "E-Control Spritpreisrechner",
   "location": {
     "name": "Tamsweg",
@@ -201,6 +201,70 @@
         "website": "http://rumpold.net"
       },
       {
+        "id": 1474151,
+        "name": "eni24",
+        "address": "Katschberg Bundesstrasse",
+        "postalCode": "5570",
+        "city": "Mauterndorf",
+        "latitude": 47.1295,
+        "longitude": 13.684,
+        "distance": 9.58907674876661,
+        "open": true,
+        "price": 1.879,
+        "openingHours": [
+          {
+            "label": "Montag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 1
+          },
+          {
+            "label": "Dienstag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 2
+          },
+          {
+            "label": "Mittwoch",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 3
+          },
+          {
+            "label": "Donnerstag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 4
+          },
+          {
+            "label": "Freitag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 5
+          },
+          {
+            "label": "Samstag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 6
+          },
+          {
+            "label": "Sonntag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 7
+          },
+          {
+            "label": "Feiertag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 8
+          }
+        ],
+        "telephone": "06478800",
+        "website": null
+      },
+      {
         "id": 27330,
         "name": "Lagerhaus-Tankstelle 24 h",
         "address": "Wöltingerstrasse 9a",
@@ -274,7 +338,7 @@
         "longitude": 13.8077,
         "distance": 0.43273301179696894,
         "open": true,
-        "price": 1.929,
+        "price": null,
         "openingHours": [
           {
             "label": "Montag",
@@ -326,70 +390,6 @@
           }
         ],
         "telephone": "064742286",
-        "website": null
-      },
-      {
-        "id": 1474151,
-        "name": "eni24",
-        "address": "Katschberg Bundesstrasse",
-        "postalCode": "5570",
-        "city": "Mauterndorf",
-        "latitude": 47.1295,
-        "longitude": 13.684,
-        "distance": 9.58907674876661,
-        "open": true,
-        "price": 1.929,
-        "openingHours": [
-          {
-            "label": "Montag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 1
-          },
-          {
-            "label": "Dienstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 2
-          },
-          {
-            "label": "Mittwoch",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 3
-          },
-          {
-            "label": "Donnerstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 4
-          },
-          {
-            "label": "Freitag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 5
-          },
-          {
-            "label": "Samstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 6
-          },
-          {
-            "label": "Sonntag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 7
-          },
-          {
-            "label": "Feiertag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 8
-          }
-        ],
-        "telephone": "06478800",
         "website": null
       },
       {
@@ -529,7 +529,7 @@
         "latitude": 47.13381007899696,
         "longitude": 13.684237484614444,
         "distance": 9.589403325933311,
-        "open": true,
+        "open": false,
         "price": null,
         "openingHours": [
           {
@@ -971,134 +971,6 @@
         "website": null
       },
       {
-        "id": 1484625,
-        "name": "LM Tweng",
-        "address": "Tauernstraße 21",
-        "postalCode": "5563",
-        "city": "Tweng",
-        "latitude": 47.18992,
-        "longitude": 13.6031,
-        "distance": 17.13833452845083,
-        "open": true,
-        "price": null,
-        "openingHours": [
-          {
-            "label": "Montag",
-            "from": "08:00",
-            "to": "22:30",
-            "order": 1
-          },
-          {
-            "label": "Dienstag",
-            "from": "08:00",
-            "to": "22:30",
-            "order": 2
-          },
-          {
-            "label": "Mittwoch",
-            "from": "08:00",
-            "to": "22:30",
-            "order": 3
-          },
-          {
-            "label": "Donnerstag",
-            "from": "08:00",
-            "to": "22:30",
-            "order": 4
-          },
-          {
-            "label": "Freitag",
-            "from": "08:00",
-            "to": "22:30",
-            "order": 5
-          },
-          {
-            "label": "Samstag",
-            "from": "08:00",
-            "to": "22:30",
-            "order": 6
-          },
-          {
-            "label": "Sonntag",
-            "from": "08:00",
-            "to": "22:30",
-            "order": 7
-          },
-          {
-            "label": "Feiertag",
-            "from": "08:00",
-            "to": "22:30",
-            "order": 8
-          }
-        ],
-        "telephone": null,
-        "website": null
-      },
-      {
-        "id": 1484247,
-        "name": "Autohaus Griessner GmbH",
-        "address": "Markt 117",
-        "postalCode": "5570",
-        "city": "Mauterndorf",
-        "latitude": 47.13381007899696,
-        "longitude": 13.684237484614444,
-        "distance": 9.589403325933311,
-        "open": true,
-        "price": null,
-        "openingHours": [
-          {
-            "label": "Montag",
-            "from": "07:30",
-            "to": "17:30",
-            "order": 1
-          },
-          {
-            "label": "Dienstag",
-            "from": "07:30",
-            "to": "17:30",
-            "order": 2
-          },
-          {
-            "label": "Mittwoch",
-            "from": "07:30",
-            "to": "17:30",
-            "order": 3
-          },
-          {
-            "label": "Donnerstag",
-            "from": "07:30",
-            "to": "17:30",
-            "order": 4
-          },
-          {
-            "label": "Freitag",
-            "from": "07:30",
-            "to": "17:30",
-            "order": 5
-          },
-          {
-            "label": "Samstag",
-            "from": "08:00",
-            "to": "12:00",
-            "order": 6
-          },
-          {
-            "label": "Sonntag",
-            "from": "00:00",
-            "to": "00:00",
-            "order": 7
-          },
-          {
-            "label": "Feiertag",
-            "from": "00:00",
-            "to": "00:00",
-            "order": 8
-          }
-        ],
-        "telephone": null,
-        "website": null
-      },
-      {
         "id": 280,
         "name": "OMV - Sankt Michael im Lungau Bundesstraße 112",
         "address": "Bundesstrasse 112",
@@ -1225,6 +1097,134 @@
         ],
         "telephone": "43647720010",
         "website": "http://www.lm-energy.at"
+      },
+      {
+        "id": 1484625,
+        "name": "LM Tweng",
+        "address": "Tauernstraße 21",
+        "postalCode": "5563",
+        "city": "Tweng",
+        "latitude": 47.18992,
+        "longitude": 13.6031,
+        "distance": 17.13833452845083,
+        "open": true,
+        "price": null,
+        "openingHours": [
+          {
+            "label": "Montag",
+            "from": "08:00",
+            "to": "22:30",
+            "order": 1
+          },
+          {
+            "label": "Dienstag",
+            "from": "08:00",
+            "to": "22:30",
+            "order": 2
+          },
+          {
+            "label": "Mittwoch",
+            "from": "08:00",
+            "to": "22:30",
+            "order": 3
+          },
+          {
+            "label": "Donnerstag",
+            "from": "08:00",
+            "to": "22:30",
+            "order": 4
+          },
+          {
+            "label": "Freitag",
+            "from": "08:00",
+            "to": "22:30",
+            "order": 5
+          },
+          {
+            "label": "Samstag",
+            "from": "08:00",
+            "to": "22:30",
+            "order": 6
+          },
+          {
+            "label": "Sonntag",
+            "from": "08:00",
+            "to": "22:30",
+            "order": 7
+          },
+          {
+            "label": "Feiertag",
+            "from": "08:00",
+            "to": "22:30",
+            "order": 8
+          }
+        ],
+        "telephone": null,
+        "website": null
+      },
+      {
+        "id": 1484247,
+        "name": "Autohaus Griessner GmbH",
+        "address": "Markt 117",
+        "postalCode": "5570",
+        "city": "Mauterndorf",
+        "latitude": 47.13381007899696,
+        "longitude": 13.684237484614444,
+        "distance": 9.589403325933311,
+        "open": false,
+        "price": null,
+        "openingHours": [
+          {
+            "label": "Montag",
+            "from": "07:30",
+            "to": "17:30",
+            "order": 1
+          },
+          {
+            "label": "Dienstag",
+            "from": "07:30",
+            "to": "17:30",
+            "order": 2
+          },
+          {
+            "label": "Mittwoch",
+            "from": "07:30",
+            "to": "17:30",
+            "order": 3
+          },
+          {
+            "label": "Donnerstag",
+            "from": "07:30",
+            "to": "17:30",
+            "order": 4
+          },
+          {
+            "label": "Freitag",
+            "from": "07:30",
+            "to": "17:30",
+            "order": 5
+          },
+          {
+            "label": "Samstag",
+            "from": "08:00",
+            "to": "12:00",
+            "order": 6
+          },
+          {
+            "label": "Sonntag",
+            "from": "00:00",
+            "to": "00:00",
+            "order": 7
+          },
+          {
+            "label": "Feiertag",
+            "from": "00:00",
+            "to": "00:00",
+            "order": 8
+          }
+        ],
+        "telephone": null,
+        "website": null
       },
       {
         "id": 33986,
