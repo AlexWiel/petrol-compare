@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:39:20.673Z",
+  "updatedAt": "2026-12-24T18:53:26.480Z",
   "source": "E-Control Spritpreisrechner",
   "location": {
     "name": "Tamsweg",
@@ -273,7 +273,7 @@
         "latitude": 47.13381007899696,
         "longitude": 13.684237484614444,
         "distance": 9.589403325933311,
-        "open": true,
+        "open": false,
         "price": 1.939,
         "openingHours": [
           {
@@ -457,70 +457,6 @@
         "website": "www.omv.com"
       },
       {
-        "id": 1477484,
-        "name": "Rumpold",
-        "address": "Gewerbepark",
-        "postalCode": "5580",
-        "city": "Tamsweg",
-        "latitude": 47.133005,
-        "longitude": 13.795488,
-        "distance": 1.258595822459027,
-        "open": true,
-        "price": null,
-        "openingHours": [
-          {
-            "label": "Montag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 1
-          },
-          {
-            "label": "Dienstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 2
-          },
-          {
-            "label": "Mittwoch",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 3
-          },
-          {
-            "label": "Donnerstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 4
-          },
-          {
-            "label": "Freitag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 5
-          },
-          {
-            "label": "Samstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 6
-          },
-          {
-            "label": "Sonntag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 7
-          },
-          {
-            "label": "Feiertag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 8
-          }
-        ],
-        "telephone": "+43384738005016",
-        "website": "http://rumpold.net"
-      },
-      {
         "id": 7699,
         "name": "BP",
         "address": "Murtaler Straße 579",
@@ -583,6 +519,70 @@
         ],
         "telephone": "43647720010",
         "website": "http://www.lm-energy.at"
+      },
+      {
+        "id": 1477484,
+        "name": "Rumpold",
+        "address": "Gewerbepark",
+        "postalCode": "5580",
+        "city": "Tamsweg",
+        "latitude": 47.133005,
+        "longitude": 13.795488,
+        "distance": 1.258595822459027,
+        "open": true,
+        "price": null,
+        "openingHours": [
+          {
+            "label": "Montag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 1
+          },
+          {
+            "label": "Dienstag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 2
+          },
+          {
+            "label": "Mittwoch",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 3
+          },
+          {
+            "label": "Donnerstag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 4
+          },
+          {
+            "label": "Freitag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 5
+          },
+          {
+            "label": "Samstag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 6
+          },
+          {
+            "label": "Sonntag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 7
+          },
+          {
+            "label": "Feiertag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 8
+          }
+        ],
+        "telephone": "+43384738005016",
+        "website": "http://rumpold.net"
       },
       {
         "id": 33986,
@@ -979,7 +979,7 @@
         "latitude": 47.13381007899696,
         "longitude": 13.684237484614444,
         "distance": 9.589403325933311,
-        "open": true,
+        "open": false,
         "price": 1.759,
         "openingHours": [
           {
