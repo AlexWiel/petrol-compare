@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T10:54:17.371Z",
+  "updatedAt": "2026-12-30T18:30:56.292Z",
   "source": "E-Control Spritpreisrechner",
   "location": {
     "name": "Tamsweg",
@@ -18,7 +18,7 @@
         "longitude": 13.9628069,
         "distance": 12.545945176557474,
         "open": true,
-        "price": 1.789,
+        "price": 1.804,
         "openingHours": [
           {
             "label": "Montag",
@@ -82,7 +82,7 @@
         "longitude": 13.80501,
         "distance": 0.6520692699002294,
         "open": true,
-        "price": 1.898,
+        "price": 1.928,
         "openingHours": [
           {
             "label": "Montag",
@@ -146,7 +146,7 @@
         "longitude": 13.795488,
         "distance": 1.258595822459027,
         "open": true,
-        "price": 1.898,
+        "price": 1.928,
         "openingHours": [
           {
             "label": "Montag",
@@ -210,7 +210,7 @@
         "longitude": 13.8077,
         "distance": 0.43273301179696894,
         "open": true,
-        "price": 1.918,
+        "price": 1.948,
         "openingHours": [
           {
             "label": "Montag",
@@ -274,7 +274,7 @@
         "longitude": 13.684,
         "distance": 9.58907674876661,
         "open": true,
-        "price": 1.929,
+        "price": 1.959,
         "openingHours": [
           {
             "label": "Montag",
@@ -529,7 +529,7 @@
         "latitude": 47.13381007899696,
         "longitude": 13.684237484614444,
         "distance": 9.589403325933311,
-        "open": true,
+        "open": false,
         "price": null,
         "openingHours": [
           {
@@ -660,7 +660,7 @@
         "longitude": 13.9628069,
         "distance": 12.545945176557474,
         "open": true,
-        "price": 1.612,
+        "price": 1.639,
         "openingHours": [
           {
             "label": "Montag",
@@ -713,134 +713,6 @@
         ],
         "telephone": "4335342318",
         "website": "https://www.socarenergy.at/"
-      },
-      {
-        "id": 628750,
-        "name": "AVIA Xpress (Automaten-Tankstelle)",
-        "address": "Zinsgasse 21",
-        "postalCode": "5580",
-        "city": "Tamsweg",
-        "latitude": 47.132756,
-        "longitude": 13.80501,
-        "distance": 0.6520692699002294,
-        "open": true,
-        "price": 1.749,
-        "openingHours": [
-          {
-            "label": "Montag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 1
-          },
-          {
-            "label": "Dienstag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 2
-          },
-          {
-            "label": "Mittwoch",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 3
-          },
-          {
-            "label": "Donnerstag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 4
-          },
-          {
-            "label": "Freitag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 5
-          },
-          {
-            "label": "Samstag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 6
-          },
-          {
-            "label": "Sonntag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 7
-          },
-          {
-            "label": "Feiertag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 8
-          }
-        ],
-        "telephone": "43775287991",
-        "website": "http://www.avia-moser.at"
-      },
-      {
-        "id": 1474151,
-        "name": "eni24",
-        "address": "Katschberg Bundesstrasse",
-        "postalCode": "5570",
-        "city": "Mauterndorf",
-        "latitude": 47.1295,
-        "longitude": 13.684,
-        "distance": 9.58907674876661,
-        "open": true,
-        "price": 1.749,
-        "openingHours": [
-          {
-            "label": "Montag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 1
-          },
-          {
-            "label": "Dienstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 2
-          },
-          {
-            "label": "Mittwoch",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 3
-          },
-          {
-            "label": "Donnerstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 4
-          },
-          {
-            "label": "Freitag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 5
-          },
-          {
-            "label": "Samstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 6
-          },
-          {
-            "label": "Sonntag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 7
-          },
-          {
-            "label": "Feiertag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 8
-          }
-        ],
-        "telephone": "06478800",
-        "website": null
       },
       {
         "id": 449140,
@@ -907,70 +779,6 @@
         "website": null
       },
       {
-        "id": 27330,
-        "name": "Lagerhaus-Tankstelle 24 h",
-        "address": "Wöltingerstrasse 9a",
-        "postalCode": "5580",
-        "city": "Tamsweg",
-        "latitude": 47.1346161,
-        "longitude": 13.8082987,
-        "distance": 0.7242637082073807,
-        "open": true,
-        "price": 1.759,
-        "openingHours": [
-          {
-            "label": "Montag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 1
-          },
-          {
-            "label": "Dienstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 2
-          },
-          {
-            "label": "Mittwoch",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 3
-          },
-          {
-            "label": "Donnerstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 4
-          },
-          {
-            "label": "Freitag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 5
-          },
-          {
-            "label": "Samstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 6
-          },
-          {
-            "label": "Sonntag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 7
-          },
-          {
-            "label": "Feiertag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 8
-          }
-        ],
-        "telephone": "4364746152",
-        "website": "http://www.salzburger-lagerhaus.at"
-      },
-      {
         "id": 1484625,
         "name": "LM Tweng",
         "address": "Tauernstraße 21",
@@ -980,7 +788,7 @@
         "longitude": 13.6031,
         "distance": 17.13833452845083,
         "open": true,
-        "price": null,
+        "price": 1.779,
         "openingHours": [
           {
             "label": "Montag",
@@ -1035,6 +843,70 @@
         "website": null
       },
       {
+        "id": 628750,
+        "name": "AVIA Xpress (Automaten-Tankstelle)",
+        "address": "Zinsgasse 21",
+        "postalCode": "5580",
+        "city": "Tamsweg",
+        "latitude": 47.132756,
+        "longitude": 13.80501,
+        "distance": 0.6520692699002294,
+        "open": true,
+        "price": 1.789,
+        "openingHours": [
+          {
+            "label": "Montag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 1
+          },
+          {
+            "label": "Dienstag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 2
+          },
+          {
+            "label": "Mittwoch",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 3
+          },
+          {
+            "label": "Donnerstag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 4
+          },
+          {
+            "label": "Freitag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 5
+          },
+          {
+            "label": "Samstag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 6
+          },
+          {
+            "label": "Sonntag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 7
+          },
+          {
+            "label": "Feiertag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 8
+          }
+        ],
+        "telephone": "43775287991",
+        "website": "http://www.avia-moser.at"
+      },
+      {
         "id": 280,
         "name": "OMV - Sankt Michael im Lungau Bundesstraße 112",
         "address": "Bundesstrasse 112",
@@ -1044,7 +916,7 @@
         "longitude": 13.67553,
         "distance": 10.919617226499852,
         "open": true,
-        "price": null,
+        "price": 1.789,
         "openingHours": [
           {
             "label": "Montag",
@@ -1108,7 +980,7 @@
         "longitude": 13.633711338043213,
         "distance": 13.870658614961432,
         "open": true,
-        "price": null,
+        "price": 1.789,
         "openingHours": [
           {
             "label": "Montag",
@@ -1163,6 +1035,134 @@
         "website": "http://www.lm-energy.at"
       },
       {
+        "id": 27330,
+        "name": "Lagerhaus-Tankstelle 24 h",
+        "address": "Wöltingerstrasse 9a",
+        "postalCode": "5580",
+        "city": "Tamsweg",
+        "latitude": 47.1346161,
+        "longitude": 13.8082987,
+        "distance": 0.7242637082073807,
+        "open": true,
+        "price": null,
+        "openingHours": [
+          {
+            "label": "Montag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 1
+          },
+          {
+            "label": "Dienstag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 2
+          },
+          {
+            "label": "Mittwoch",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 3
+          },
+          {
+            "label": "Donnerstag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 4
+          },
+          {
+            "label": "Freitag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 5
+          },
+          {
+            "label": "Samstag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 6
+          },
+          {
+            "label": "Sonntag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 7
+          },
+          {
+            "label": "Feiertag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 8
+          }
+        ],
+        "telephone": "4364746152",
+        "website": "http://www.salzburger-lagerhaus.at"
+      },
+      {
+        "id": 1474151,
+        "name": "eni24",
+        "address": "Katschberg Bundesstrasse",
+        "postalCode": "5570",
+        "city": "Mauterndorf",
+        "latitude": 47.1295,
+        "longitude": 13.684,
+        "distance": 9.58907674876661,
+        "open": true,
+        "price": null,
+        "openingHours": [
+          {
+            "label": "Montag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 1
+          },
+          {
+            "label": "Dienstag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 2
+          },
+          {
+            "label": "Mittwoch",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 3
+          },
+          {
+            "label": "Donnerstag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 4
+          },
+          {
+            "label": "Freitag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 5
+          },
+          {
+            "label": "Samstag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 6
+          },
+          {
+            "label": "Sonntag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 7
+          },
+          {
+            "label": "Feiertag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 8
+          }
+        ],
+        "telephone": "06478800",
+        "website": null
+      },
+      {
         "id": 1484247,
         "name": "Autohaus Griessner GmbH",
         "address": "Markt 117",
@@ -1171,7 +1171,7 @@
         "latitude": 47.13381007899696,
         "longitude": 13.684237484614444,
         "distance": 9.589403325933311,
-        "open": true,
+        "open": false,
         "price": null,
         "openingHours": [
           {
