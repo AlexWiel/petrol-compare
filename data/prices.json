@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T07:59:36.415Z",
+  "updatedAt": "2026-12-31T16:29:36.279Z",
   "source": "E-Control Spritpreisrechner",
   "location": {
     "name": "Klagenfurt Nord",
@@ -1099,70 +1099,6 @@
         "website": null
       },
       {
-        "id": 1474130,
-        "name": "eni",
-        "address": "St.Veiter-Strasse 168",
-        "postalCode": "9020",
-        "city": "Klagenfurt",
-        "latitude": 46.6442357,
-        "longitude": 14.31504931,
-        "distance": 1.2674012714010956,
-        "open": true,
-        "price": null,
-        "openingHours": [
-          {
-            "label": "Montag",
-            "from": "06:00",
-            "to": "21:00",
-            "order": 1
-          },
-          {
-            "label": "Dienstag",
-            "from": "06:00",
-            "to": "21:00",
-            "order": 2
-          },
-          {
-            "label": "Mittwoch",
-            "from": "06:00",
-            "to": "21:00",
-            "order": 3
-          },
-          {
-            "label": "Donnerstag",
-            "from": "06:00",
-            "to": "21:00",
-            "order": 4
-          },
-          {
-            "label": "Freitag",
-            "from": "06:00",
-            "to": "21:00",
-            "order": 5
-          },
-          {
-            "label": "Samstag",
-            "from": "07:00",
-            "to": "21:00",
-            "order": 6
-          },
-          {
-            "label": "Sonntag",
-            "from": "07:30",
-            "to": "20:00",
-            "order": 7
-          },
-          {
-            "label": "Feiertag",
-            "from": "07:30",
-            "to": "20:00",
-            "order": 8
-          }
-        ],
-        "telephone": "046341709",
-        "website": null
-      },
-      {
         "id": 1473271,
         "name": "Turmöl",
         "address": "Villacher Ring 41",
@@ -1288,6 +1224,70 @@
           }
         ],
         "telephone": "0463515988",
+        "website": null
+      },
+      {
+        "id": 1474130,
+        "name": "eni",
+        "address": "St.Veiter-Strasse 168",
+        "postalCode": "9020",
+        "city": "Klagenfurt",
+        "latitude": 46.6442357,
+        "longitude": 14.31504931,
+        "distance": 1.2674012714010956,
+        "open": true,
+        "price": null,
+        "openingHours": [
+          {
+            "label": "Montag",
+            "from": "06:00",
+            "to": "21:00",
+            "order": 1
+          },
+          {
+            "label": "Dienstag",
+            "from": "06:00",
+            "to": "21:00",
+            "order": 2
+          },
+          {
+            "label": "Mittwoch",
+            "from": "06:00",
+            "to": "21:00",
+            "order": 3
+          },
+          {
+            "label": "Donnerstag",
+            "from": "06:00",
+            "to": "21:00",
+            "order": 4
+          },
+          {
+            "label": "Freitag",
+            "from": "06:00",
+            "to": "21:00",
+            "order": 5
+          },
+          {
+            "label": "Samstag",
+            "from": "07:00",
+            "to": "21:00",
+            "order": 6
+          },
+          {
+            "label": "Sonntag",
+            "from": "07:30",
+            "to": "20:00",
+            "order": 7
+          },
+          {
+            "label": "Feiertag",
+            "from": "07:30",
+            "to": "20:00",
+            "order": 8
+          }
+        ],
+        "telephone": "046341709",
         "website": null
       }
     ]
