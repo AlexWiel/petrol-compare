@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:29:36.279Z",
+  "updatedAt": "2027-01-01T12:55:07.531Z",
   "source": "E-Control Spritpreisrechner",
   "location": {
     "name": "Klagenfurt Nord",
@@ -393,70 +393,6 @@
         "website": "http://www.doppler.at"
       },
       {
-        "id": 1474203,
-        "name": "eni",
-        "address": "St. Veiter-Strasse 61",
-        "postalCode": "9020",
-        "city": "Klagenfurt",
-        "latitude": 46.6359,
-        "longitude": 14.3118,
-        "distance": 1.3224230043849257,
-        "open": true,
-        "price": null,
-        "openingHours": [
-          {
-            "label": "Montag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 1
-          },
-          {
-            "label": "Dienstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 2
-          },
-          {
-            "label": "Mittwoch",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 3
-          },
-          {
-            "label": "Donnerstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 4
-          },
-          {
-            "label": "Freitag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 5
-          },
-          {
-            "label": "Samstag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 6
-          },
-          {
-            "label": "Sonntag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 7
-          },
-          {
-            "label": "Feiertag",
-            "from": "00:00",
-            "to": "24:00",
-            "order": 8
-          }
-        ],
-        "telephone": "0463440392",
-        "website": null
-      },
-      {
         "id": 1473271,
         "name": "Turmöl",
         "address": "Villacher Ring 41",
@@ -519,6 +455,70 @@
         ],
         "telephone": "+4372277104",
         "website": "http://www.doppler.at"
+      },
+      {
+        "id": 1474203,
+        "name": "eni",
+        "address": "St. Veiter-Strasse 61",
+        "postalCode": "9020",
+        "city": "Klagenfurt",
+        "latitude": 46.6359,
+        "longitude": 14.3118,
+        "distance": 1.3224230043849257,
+        "open": true,
+        "price": null,
+        "openingHours": [
+          {
+            "label": "Montag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 1
+          },
+          {
+            "label": "Dienstag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 2
+          },
+          {
+            "label": "Mittwoch",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 3
+          },
+          {
+            "label": "Donnerstag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 4
+          },
+          {
+            "label": "Freitag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 5
+          },
+          {
+            "label": "Samstag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 6
+          },
+          {
+            "label": "Sonntag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 7
+          },
+          {
+            "label": "Feiertag",
+            "from": "00:00",
+            "to": "24:00",
+            "order": 8
+          }
+        ],
+        "telephone": "0463440392",
+        "website": null
       },
       {
         "id": 449832,
@@ -1163,70 +1163,6 @@
         "website": "http://www.doppler.at"
       },
       {
-        "id": 449832,
-        "name": "Shell Austria",
-        "address": "KOSCHATSTRASSE 116 NORD",
-        "postalCode": "9020",
-        "city": "KLAGENFURT",
-        "latitude": 46.6233,
-        "longitude": 14.28377,
-        "distance": 2.514438089603573,
-        "open": true,
-        "price": null,
-        "openingHours": [
-          {
-            "label": "Montag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 1
-          },
-          {
-            "label": "Dienstag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 2
-          },
-          {
-            "label": "Mittwoch",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 3
-          },
-          {
-            "label": "Donnerstag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 4
-          },
-          {
-            "label": "Freitag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 5
-          },
-          {
-            "label": "Samstag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 6
-          },
-          {
-            "label": "Sonntag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 7
-          },
-          {
-            "label": "Feiertag",
-            "from": "06:00",
-            "to": "22:00",
-            "order": 8
-          }
-        ],
-        "telephone": "0463515988",
-        "website": null
-      },
-      {
         "id": 1474130,
         "name": "eni",
         "address": "St.Veiter-Strasse 168",
@@ -1288,6 +1224,70 @@
           }
         ],
         "telephone": "046341709",
+        "website": null
+      },
+      {
+        "id": 449832,
+        "name": "Shell Austria",
+        "address": "KOSCHATSTRASSE 116 NORD",
+        "postalCode": "9020",
+        "city": "KLAGENFURT",
+        "latitude": 46.6233,
+        "longitude": 14.28377,
+        "distance": 2.514438089603573,
+        "open": true,
+        "price": null,
+        "openingHours": [
+          {
+            "label": "Montag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 1
+          },
+          {
+            "label": "Dienstag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 2
+          },
+          {
+            "label": "Mittwoch",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 3
+          },
+          {
+            "label": "Donnerstag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 4
+          },
+          {
+            "label": "Freitag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 5
+          },
+          {
+            "label": "Samstag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 6
+          },
+          {
+            "label": "Sonntag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 7
+          },
+          {
+            "label": "Feiertag",
+            "from": "06:00",
+            "to": "22:00",
+            "order": 8
+          }
+        ],
+        "telephone": "0463515988",
         "website": null
       }
     ]
