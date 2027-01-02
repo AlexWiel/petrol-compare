@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T09:16:52.449Z",
+  "updatedAt": "2027-01-02T16:26:48.253Z",
   "source": "E-Control Spritpreisrechner",
   "location": {
     "name": "Tamsweg",
@@ -401,7 +401,7 @@
         "latitude": 47.13381007899696,
         "longitude": 13.684237484614444,
         "distance": 9.589403325933311,
-        "open": true,
+        "open": false,
         "price": null,
         "openingHours": [
           {
@@ -979,7 +979,7 @@
         "latitude": 47.13381007899696,
         "longitude": 13.684237484614444,
         "distance": 9.589403325933311,
-        "open": true,
+        "open": false,
         "price": null,
         "openingHours": [
           {
